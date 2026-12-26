@@ -1,0 +1,577 @@
+league_shortcut,season_start_year,team_id,games,points,gd,gf,pos,team_name,champion
+bl1,2010,7,34,75,45,67,1,Borussia Dortmund,t
+bl1,2010,6,34,68,20,64,2,Bayer 04 Leverkusen,f
+bl1,2010,40,34,65,41,81,3,FC Bayern München,f
+bl1,2010,55,34,60,4,49,4,Hannover 96,f
+bl1,2010,81,34,58,13,52,5,1. FSV Mainz 05,f
+bl1,2010,79,34,47,2,47,6,1. FC Nürnberg,f
+bl1,2010,76,34,46,-3,48,7,1. FC Kaiserslautern,f
+bl1,2010,100,34,45,-6,46,8,Hamburger SV,f
+bl1,2010,112,34,44,-9,41,9,SC Freiburg,f
+bl1,2010,65,34,44,-15,47,10,1. FC Köln,f
+bl1,2010,175,34,43,0,50,11,TSG Hoffenheim,f
+bl1,2010,16,34,42,1,60,12,VfB Stuttgart,f
+bl1,2010,134,34,41,-14,47,13,SV Werder Bremen,f
+bl1,2010,9,34,40,-6,38,14,FC Schalke 04,f
+bl1,2010,131,34,38,-5,43,15,VfL Wolfsburg,f
+bl1,2010,87,34,36,-17,48,16,Borussia Mönchengladbach,f
+bl1,2010,91,34,34,-18,31,17,Eintracht Frankfurt,f
+bl1,2010,98,34,29,-33,35,18,FC St. Pauli,f
+bl1,2011,7,34,81,55,80,1,Borussia Dortmund,t
+bl1,2011,40,34,73,55,77,2,FC Bayern München,f
+bl1,2011,9,34,64,30,74,3,FC Schalke 04,f
+bl1,2011,87,34,60,25,49,4,Borussia Mönchengladbach,f
+bl1,2011,6,34,54,8,52,5,Bayer 04 Leverkusen,f
+bl1,2011,16,34,53,17,63,6,VfB Stuttgart,f
+bl1,2011,55,34,48,-4,41,7,Hannover 96,f
+bl1,2011,131,34,44,-13,47,8,VfL Wolfsburg,f
+bl1,2011,134,34,42,-9,49,9,SV Werder Bremen,f
+bl1,2011,79,34,42,-11,38,10,1. FC Nürnberg,f
+bl1,2011,123,34,41,-6,41,11,TSG 1899 Hoffenheim,f
+bl1,2011,112,34,40,-16,45,12,SC Freiburg,f
+bl1,2011,81,34,39,-4,47,13,1. FSV Mainz 05,f
+bl1,2011,95,34,38,-13,36,14,FC Augsburg,f
+bl1,2011,100,34,36,-22,35,15,Hamburger SV,f
+bl1,2011,54,34,31,-26,38,16,Hertha BSC,f
+bl1,2011,65,34,30,-36,39,17,1. FC Köln,f
+bl1,2011,76,34,23,-30,24,18,1. FC Kaiserslautern,f
+bl1,2012,40,34,91,80,98,1,FC Bayern München,t
+bl1,2012,7,34,66,39,81,2,Borussia Dortmund,f
+bl1,2012,6,34,65,26,65,3,Bayer 04 Leverkusen,f
+bl1,2012,9,34,55,8,58,4,FC Schalke 04,f
+bl1,2012,112,34,51,5,45,5,SC Freiburg,f
+bl1,2012,91,34,51,3,49,6,Eintracht Frankfurt,f
+bl1,2012,100,34,48,-11,42,7,Hamburger SV,f
+bl1,2012,87,34,47,-4,45,8,Borussia Mönchengladbach,f
+bl1,2012,55,34,45,-2,60,9,Hannover 96,f
+bl1,2012,79,34,44,-8,39,10,1. FC Nürnberg,f
+bl1,2012,131,34,43,-5,47,11,VfL Wolfsburg,f
+bl1,2012,16,34,43,-18,37,12,VfB Stuttgart,f
+bl1,2012,81,34,42,-2,42,13,1. FSV Mainz 05,f
+bl1,2012,134,34,34,-16,50,14,SV Werder Bremen,f
+bl1,2012,95,34,33,-18,33,15,FC Augsburg,f
+bl1,2012,175,34,31,-25,42,16,TSG Hoffenheim,f
+bl1,2012,185,34,30,-18,39,17,Fortuna Düsseldorf,f
+bl1,2012,115,34,21,-34,26,18,SpVgg Greuther Fürth,f
+bl1,2013,40,34,90,71,94,1,FC Bayern München,t
+bl1,2013,7,34,71,42,80,2,Borussia Dortmund,f
+bl1,2013,9,34,64,20,63,3,FC Schalke 04,f
+bl1,2013,6,34,61,19,60,4,Bayer 04 Leverkusen,f
+bl1,2013,131,34,60,13,63,5,VfL Wolfsburg,f
+bl1,2013,87,34,55,16,59,6,Borussia Mönchengladbach,f
+bl1,2013,81,34,53,-2,52,7,1. FSV Mainz 05,f
+bl1,2013,95,34,52,0,47,8,FC Augsburg,f
+bl1,2013,123,34,44,2,72,9,TSG 1899 Hoffenheim,f
+bl1,2013,55,34,42,-13,46,10,Hannover 96,f
+bl1,2013,54,34,41,-8,40,11,Hertha BSC,f
+bl1,2013,134,34,39,-24,42,12,SV Werder Bremen,f
+bl1,2013,91,34,36,-17,40,13,Eintracht Frankfurt,f
+bl1,2013,112,34,36,-18,43,14,SC Freiburg,f
+bl1,2013,16,34,32,-13,49,15,VfB Stuttgart,f
+bl1,2013,100,34,27,-24,51,16,Hamburger SV,f
+bl1,2013,79,34,26,-33,37,17,1. FC Nürnberg,f
+bl1,2013,74,34,25,-31,29,18,Eintracht Braunschweig,f
+bl1,2014,40,34,79,62,80,1,FC Bayern München,t
+bl1,2014,131,34,69,34,72,2,VfL Wolfsburg,f
+bl1,2014,87,34,66,27,53,3,Borussia Mönchengladbach,f
+bl1,2014,6,34,61,25,62,4,Bayer 04 Leverkusen,f
+bl1,2014,95,34,49,0,43,5,FC Augsburg,f
+bl1,2014,9,34,48,2,42,6,FC Schalke 04,f
+bl1,2014,7,34,46,5,47,7,Borussia Dortmund,f
+bl1,2014,175,34,44,-6,49,8,TSG Hoffenheim,f
+bl1,2014,91,34,43,-6,56,9,Eintracht Frankfurt,f
+bl1,2014,134,34,43,-15,50,10,SV Werder Bremen,f
+bl1,2014,81,34,40,-2,45,11,1. FSV Mainz 05,f
+bl1,2014,65,34,40,-6,34,12,1. FC Köln,f
+bl1,2014,55,34,37,-16,40,13,Hannover 96,f
+bl1,2014,16,34,36,-18,42,14,VfB Stuttgart,f
+bl1,2014,54,34,35,-16,36,15,Hertha BSC,f
+bl1,2014,100,34,35,-25,25,16,Hamburger SV,f
+bl1,2014,112,34,34,-11,36,17,SC Freiburg,f
+bl1,2014,31,34,31,-34,31,18,SC Paderborn 07,f
+bl1,2015,40,34,88,63,80,1,FC Bayern München,t
+bl1,2015,7,34,78,48,82,2,Borussia Dortmund,f
+bl1,2015,6,34,60,16,56,3,Bayer 04 Leverkusen,f
+bl1,2015,87,34,55,17,67,4,Borussia Mönchengladbach,f
+bl1,2015,9,34,52,2,51,5,FC Schalke 04,f
+bl1,2015,81,34,50,4,46,6,1. FSV Mainz 05,f
+bl1,2015,54,34,50,0,42,7,Hertha BSC,f
+bl1,2015,131,34,45,-2,47,8,VfL Wolfsburg,f
+bl1,2015,65,34,43,-4,38,9,1. FC Köln,f
+bl1,2015,100,34,41,-6,40,10,Hamburger SV,f
+bl1,2015,171,34,40,-9,33,11,FC Ingolstadt 04,f
+bl1,2015,95,34,38,-10,42,12,FC Augsburg,f
+bl1,2015,134,34,38,-15,50,13,SV Werder Bremen,f
+bl1,2015,118,34,38,-15,38,14,SV Darmstadt 98,f
+bl1,2015,175,34,37,-15,39,15,TSG Hoffenheim,f
+bl1,2015,91,34,36,-18,34,16,Eintracht Frankfurt,f
+bl1,2015,16,34,33,-25,50,17,VfB Stuttgart,f
+bl1,2015,55,34,25,-31,31,18,Hannover 96,f
+bl1,2016,40,34,82,67,89,1,FC Bayern München,t
+bl1,2016,1635,34,67,27,66,2,RB Leipzig,f
+bl1,2016,7,34,64,32,72,3,Borussia Dortmund,f
+bl1,2016,175,34,62,27,64,4,TSG Hoffenheim,f
+bl1,2016,65,34,49,9,51,5,1. FC Köln,f
+bl1,2016,54,34,49,-4,43,6,Hertha BSC,f
+bl1,2016,112,34,48,-18,42,7,SC Freiburg,f
+bl1,2016,134,34,45,-3,61,8,SV Werder Bremen,f
+bl1,2016,87,34,45,-4,45,9,Borussia Mönchengladbach,f
+bl1,2016,9,34,43,5,45,10,FC Schalke 04,f
+bl1,2016,91,34,42,-7,36,11,Eintracht Frankfurt,f
+bl1,2016,6,34,41,-2,53,12,Bayer 04 Leverkusen,f
+bl1,2016,95,34,38,-16,35,13,FC Augsburg,f
+bl1,2016,100,34,38,-28,33,14,Hamburger SV,f
+bl1,2016,81,34,37,-11,44,15,1. FSV Mainz 05,f
+bl1,2016,131,34,37,-18,34,16,VfL Wolfsburg,f
+bl1,2016,171,34,32,-21,36,17,FC Ingolstadt 04,f
+bl1,2016,118,34,25,-35,28,18,SV Darmstadt 98,f
+bl1,2017,40,34,84,64,92,1,FC Bayern München,t
+bl1,2017,9,34,63,16,53,2,FC Schalke 04,f
+bl1,2017,175,34,55,18,66,3,TSG Hoffenheim,f
+bl1,2017,7,34,55,17,64,4,Borussia Dortmund,f
+bl1,2017,6,34,55,14,58,5,Bayer 04 Leverkusen,f
+bl1,2017,1635,34,53,4,57,6,RB Leipzig,f
+bl1,2017,16,34,51,0,36,7,VfB Stuttgart,f
+bl1,2017,91,34,49,0,45,8,Eintracht Frankfurt,f
+bl1,2017,87,34,47,-5,47,9,Borussia Mönchengladbach,f
+bl1,2017,54,34,43,-3,43,10,Hertha BSC,f
+bl1,2017,134,34,42,-3,37,11,SV Werder Bremen,f
+bl1,2017,95,34,41,-3,43,12,FC Augsburg,f
+bl1,2017,55,34,39,-10,44,13,Hannover 96,f
+bl1,2017,81,34,36,-14,38,14,1. FSV Mainz 05,f
+bl1,2017,112,34,36,-24,32,15,SC Freiburg,f
+bl1,2017,131,34,33,-12,36,16,VfL Wolfsburg,f
+bl1,2017,100,34,31,-24,29,17,Hamburger SV,f
+bl1,2017,65,34,22,-35,35,18,1. FC Köln,f
+bl1,2018,40,34,78,56,88,1,FC Bayern München,t
+bl1,2018,7,34,76,37,81,2,Borussia Dortmund,f
+bl1,2018,1635,34,66,34,63,3,RB Leipzig,f
+bl1,2018,6,34,58,17,69,4,Bayer 04 Leverkusen,f
+bl1,2018,87,34,55,13,55,5,Borussia Mönchengladbach,f
+bl1,2018,131,34,55,12,62,6,VfL Wolfsburg,f
+bl1,2018,91,34,54,12,60,7,Eintracht Frankfurt,f
+bl1,2018,134,34,53,9,58,8,SV Werder Bremen,f
+bl1,2018,175,34,51,18,70,9,TSG Hoffenheim,f
+bl1,2018,185,34,44,-16,49,10,Fortuna Düsseldorf,f
+bl1,2018,54,34,43,-8,49,11,Hertha BSC,f
+bl1,2018,81,34,43,-11,46,12,1. FSV Mainz 05,f
+bl1,2018,112,34,36,-15,46,13,SC Freiburg,f
+bl1,2018,9,34,33,-18,37,14,FC Schalke 04,f
+bl1,2018,95,34,32,-20,51,15,FC Augsburg,f
+bl1,2018,16,34,28,-38,32,16,VfB Stuttgart,f
+bl1,2018,55,34,21,-40,31,17,Hannover 96,f
+bl1,2018,79,34,19,-42,26,18,1. FC Nürnberg,f
+bl1,2019,40,34,82,68,100,1,FC Bayern München,t
+bl1,2019,7,34,69,43,84,2,Borussia Dortmund,f
+bl1,2019,1635,34,66,44,81,3,RB Leipzig,f
+bl1,2019,87,34,65,26,66,4,Borussia Mönchengladbach,f
+bl1,2019,6,34,63,17,61,5,Bayer 04 Leverkusen,f
+bl1,2019,175,34,52,0,53,6,TSG Hoffenheim,f
+bl1,2019,131,34,49,2,48,7,VfL Wolfsburg,f
+bl1,2019,112,34,48,1,48,8,SC Freiburg,f
+bl1,2019,91,34,45,-1,59,9,Eintracht Frankfurt,f
+bl1,2019,54,34,41,-11,48,10,Hertha BSC,f
+bl1,2019,80,34,41,-17,41,11,1. FC Union Berlin,f
+bl1,2019,9,34,39,-20,38,12,FC Schalke 04,f
+bl1,2019,81,34,37,-21,44,13,1. FSV Mainz 05,f
+bl1,2019,65,34,36,-18,51,14,1. FC Köln,f
+bl1,2019,95,34,36,-18,45,15,FC Augsburg,f
+bl1,2019,134,34,31,-27,42,16,SV Werder Bremen,f
+bl1,2019,185,34,30,-31,36,17,Fortuna Düsseldorf,f
+bl1,2019,31,34,20,-37,37,18,SC Paderborn 07,f
+bl1,2020,40,34,78,55,99,1,FC Bayern München,t
+bl1,2020,1635,34,65,28,60,2,RB Leipzig,f
+bl1,2020,7,34,64,29,75,3,Borussia Dortmund,f
+bl1,2020,131,34,61,24,61,4,VfL Wolfsburg,f
+bl1,2020,91,34,60,16,69,5,Eintracht Frankfurt,f
+bl1,2020,6,34,52,14,53,6,Bayer 04 Leverkusen,f
+bl1,2020,80,34,50,7,50,7,1. FC Union Berlin,f
+bl1,2020,87,34,49,8,64,8,Borussia Mönchengladbach,f
+bl1,2020,16,34,45,1,56,9,VfB Stuttgart,f
+bl1,2020,112,34,45,0,52,10,SC Freiburg,f
+bl1,2020,175,34,43,-2,52,11,TSG Hoffenheim,f
+bl1,2020,81,34,39,-17,39,12,1. FSV Mainz 05,f
+bl1,2020,95,34,36,-18,36,13,FC Augsburg,f
+bl1,2020,54,34,35,-11,41,14,Hertha BSC,f
+bl1,2020,83,34,35,-26,26,15,DSC Arminia Bielefeld,f
+bl1,2020,65,34,33,-26,34,16,1. FC Köln,f
+bl1,2020,134,34,31,-21,36,17,SV Werder Bremen,f
+bl1,2020,9,34,16,-61,25,18,FC Schalke 04,f
+bl1,2021,40,34,77,60,97,1,FC Bayern München,t
+bl1,2021,7,34,69,33,85,2,Borussia Dortmund,f
+bl1,2021,6,34,64,33,80,3,Bayer 04 Leverkusen,f
+bl1,2021,1635,34,58,35,72,4,RB Leipzig,f
+bl1,2021,80,34,57,6,50,5,1. FC Union Berlin,f
+bl1,2021,112,34,55,12,58,6,SC Freiburg,f
+bl1,2021,65,34,52,3,52,7,1. FC Köln,f
+bl1,2021,81,34,46,5,50,8,1. FSV Mainz 05,f
+bl1,2021,175,34,46,-2,58,9,TSG Hoffenheim,f
+bl1,2021,87,34,45,-7,54,10,Borussia Mönchengladbach,f
+bl1,2021,91,34,42,-4,45,11,Eintracht Frankfurt,f
+bl1,2021,131,34,42,-11,43,12,VfL Wolfsburg,f
+bl1,2021,129,34,42,-14,38,13,VfL Bochum,f
+bl1,2021,95,34,38,-17,39,14,FC Augsburg,f
+bl1,2021,16,34,33,-18,41,15,VfB Stuttgart,f
+bl1,2021,54,34,33,-34,37,16,Hertha BSC,f
+bl1,2021,83,34,28,-26,27,17,DSC Arminia Bielefeld,f
+bl1,2021,115,34,18,-54,28,18,SpVgg Greuther Fürth,f
+bl1,2022,40,34,71,54,92,1,FC Bayern München,t
+bl1,2022,7,34,71,39,83,2,Borussia Dortmund,f
+bl1,2022,1635,34,66,23,64,3,RB Leipzig,f
+bl1,2022,80,34,62,13,51,4,1. FC Union Berlin,f
+bl1,2022,112,34,59,7,51,5,SC Freiburg,f
+bl1,2022,6,34,50,8,57,6,Bayer 04 Leverkusen,f
+bl1,2022,91,34,50,6,58,7,Eintracht Frankfurt,f
+bl1,2022,131,34,49,9,57,8,VfL Wolfsburg,f
+bl1,2022,81,34,46,-1,54,9,1. FSV Mainz 05,f
+bl1,2022,87,34,43,-3,52,10,Borussia Mönchengladbach,f
+bl1,2022,65,34,42,-5,49,11,1. FC Köln,f
+bl1,2022,175,34,36,-9,48,12,TSG Hoffenheim,f
+bl1,2022,134,34,36,-13,51,13,SV Werder Bremen,f
+bl1,2022,129,34,35,-32,40,14,VfL Bochum,f
+bl1,2022,95,34,34,-21,42,15,FC Augsburg,f
+bl1,2022,16,34,33,-12,45,16,VfB Stuttgart,f
+bl1,2022,9,34,31,-36,35,17,FC Schalke 04,f
+bl1,2022,54,34,29,-27,42,18,Hertha BSC,f
+bl1,2023,6,34,90,65,89,1,Bayer 04 Leverkusen,t
+bl1,2023,16,34,73,39,78,2,VfB Stuttgart,f
+bl1,2023,40,34,72,49,94,3,FC Bayern München,f
+bl1,2023,1635,34,65,38,77,4,RB Leipzig,f
+bl1,2023,7,34,63,25,68,5,Borussia Dortmund,f
+bl1,2023,91,34,47,1,51,6,Eintracht Frankfurt,f
+bl1,2023,175,34,46,0,66,7,TSG Hoffenheim,f
+bl1,2023,199,34,42,-5,50,8,1. FC Heidenheim 1846,f
+bl1,2023,134,34,42,-6,48,9,SV Werder Bremen,f
+bl1,2023,112,34,42,-13,45,10,SC Freiburg,f
+bl1,2023,95,34,39,-10,50,11,FC Augsburg,f
+bl1,2023,131,34,37,-15,41,12,VfL Wolfsburg,f
+bl1,2023,81,34,35,-12,39,13,1. FSV Mainz 05,f
+bl1,2023,87,34,34,-11,56,14,Borussia Mönchengladbach,f
+bl1,2023,80,34,33,-25,33,15,1. FC Union Berlin,f
+bl1,2023,129,34,33,-32,42,16,VfL Bochum,f
+bl1,2023,65,34,27,-32,28,17,1. FC Köln,f
+bl1,2023,118,34,17,-56,30,18,SV Darmstadt 98,f
+bl1,2024,40,34,82,67,99,1,FC Bayern München,t
+bl1,2024,6,34,69,29,72,2,Bayer 04 Leverkusen,f
+bl1,2024,91,34,60,22,68,3,Eintracht Frankfurt,f
+bl1,2024,7,34,57,20,71,4,Borussia Dortmund,f
+bl1,2024,112,34,55,-4,49,5,SC Freiburg,f
+bl1,2024,81,34,52,12,55,6,1. FSV Mainz 05,f
+bl1,2024,1635,34,51,5,53,7,RB Leipzig,f
+bl1,2024,134,34,51,-3,54,8,SV Werder Bremen,f
+bl1,2024,16,34,50,11,64,9,VfB Stuttgart,f
+bl1,2024,87,34,45,-2,55,10,Borussia Mönchengladbach,f
+bl1,2024,131,34,43,2,56,11,VfL Wolfsburg,f
+bl1,2024,95,34,43,-16,35,12,FC Augsburg,f
+bl1,2024,80,34,40,-16,35,13,1. FC Union Berlin,f
+bl1,2024,98,34,32,-13,28,14,FC St. Pauli,f
+bl1,2024,175,34,32,-22,46,15,TSG Hoffenheim,f
+bl1,2024,199,34,29,-27,37,16,1. FC Heidenheim 1846,f
+bl1,2024,104,34,25,-31,49,17,Holstein Kiel,f
+bl1,2024,129,34,25,-34,33,18,VfL Bochum,f
+bl1,2025,40,34,89,86,122,1,FC Bayern München,t
+bl1,2025,7,34,73,36,70,2,Borussia Dortmund,f
+bl1,2025,1635,34,65,19,66,3,RB Leipzig,f
+bl1,2025,16,34,62,22,71,4,VfB Stuttgart,f
+bl1,2025,175,34,61,13,65,5,TSG Hoffenheim,f
+bl1,2025,6,34,59,21,68,6,Bayer 04 Leverkusen,f
+bl1,2025,112,34,47,-6,51,7,SC Freiburg,f
+bl1,2025,91,34,44,-4,61,8,Eintracht Frankfurt,f
+bl1,2025,95,34,43,-16,45,9,FC Augsburg,f
+bl1,2025,81,34,40,-9,44,10,1. FSV Mainz 05,f
+bl1,2025,80,34,39,-14,44,11,1. FC Union Berlin,f
+bl1,2025,87,34,38,-11,42,12,Borussia Mönchengladbach,f
+bl1,2025,100,34,38,-14,40,13,Hamburger SV,f
+bl1,2025,65,34,32,-14,49,14,1. FC Köln,f
+bl1,2025,134,34,32,-23,37,15,SV Werder Bremen,f
+bl1,2025,131,34,29,-24,45,16,VfL Wolfsburg,f
+bl1,2025,199,34,26,-31,41,17,1. FC Heidenheim 1846,f
+bl1,2025,98,34,26,-31,29,18,FC St. Pauli,f
+bl2,2010,54,34,74,41,69,1,Hertha BSC,t
+bl2,2010,95,34,65,31,58,2,FC Augsburg,f
+bl2,2010,129,34,65,14,49,3,VfL Bochum,f
+bl2,2010,115,34,61,20,47,4,SpVgg Greuther Fürth,f
+bl2,2010,66,34,56,3,40,5,Erzgebirge Aue,f
+bl2,2010,93,34,55,13,65,6,Energie Cottbus,f
+bl2,2010,185,34,53,10,49,7,Fortuna Düsseldorf,f
+bl2,2010,107,34,52,15,53,8,MSV Duisburg,f
+bl2,2010,125,34,52,14,50,9,TSV 1860 München,f
+bl2,2010,23,34,48,-2,58,10,Alemannia Aachen,f
+bl2,2010,80,34,42,-6,39,11,1. FC Union Berlin,f
+bl2,2010,31,34,39,-15,32,12,SC Paderborn 07,f
+bl2,2010,172,34,38,-12,42,13,FSV Frankfurt,f
+bl2,2010,171,34,37,-6,40,14,FC Ingolstadt 04,f
+bl2,2010,105,34,33,-26,46,15,Karlsruher SC,f
+bl2,2010,36,34,31,-22,40,16,VfL Osnabrück,f
+bl2,2010,173,34,28,-35,30,17,Rot-Weiss Oberhausen,f
+bl2,2010,83,34,20,-37,28,18,DSC Arminia Bielefeld,f
+bl2,2011,115,34,70,46,73,1,SpVgg Greuther Fürth,t
+bl2,2011,91,34,68,43,76,2,Eintracht Frankfurt,f
+bl2,2011,185,34,62,29,64,3,Fortuna Düsseldorf,f
+bl2,2011,98,34,62,25,59,4,FC St. Pauli,f
+bl2,2011,31,34,61,9,51,5,SC Paderborn 07,f
+bl2,2011,125,34,57,16,62,6,TSV 1860 München,f
+bl2,2011,80,34,48,-3,55,7,1. FC Union Berlin,f
+bl2,2011,74,34,45,2,37,8,Eintracht Braunschweig,f
+bl2,2011,177,34,45,-2,50,9,Dynamo Dresden,f
+bl2,2011,107,34,39,-5,42,10,MSV Duisburg,f
+bl2,2011,129,34,37,-14,41,11,VfL Bochum,f
+bl2,2011,171,34,37,-15,43,12,FC Ingolstadt 04,f
+bl2,2011,172,34,35,-16,43,13,FSV Frankfurt,f
+bl2,2011,93,34,35,-19,30,14,Energie Cottbus,f
+bl2,2011,66,34,35,-24,31,15,Erzgebirge Aue,f
+bl2,2011,105,34,33,-26,34,16,Karlsruher SC,f
+bl2,2011,23,34,31,-17,30,17,Alemannia Aachen,f
+bl2,2011,102,34,27,-29,34,18,Hansa Rostock,f
+bl2,2012,54,34,76,37,65,1,Hertha BSC,t
+bl2,2012,74,34,67,18,52,2,Eintracht Braunschweig,f
+bl2,2012,76,34,58,22,55,3,1. FC Kaiserslautern,f
+bl2,2012,172,34,54,10,55,4,FSV Frankfurt,f
+bl2,2012,65,34,54,10,43,5,1. FC Köln,f
+bl2,2012,125,34,49,8,39,6,TSV 1860 München,f
+bl2,2012,80,34,49,1,50,7,1. FC Union Berlin,f
+bl2,2012,93,34,48,5,41,8,Energie Cottbus,f
+bl2,2012,183,34,46,1,40,9,VfR Aalen,f
+bl2,2012,98,34,43,-3,44,10,FC St. Pauli,f
+bl2,2012,107,34,43,-12,37,11,MSV Duisburg,f
+bl2,2012,31,34,42,0,45,12,SC Paderborn 07,f
+bl2,2012,171,34,42,-7,36,13,FC Ingolstadt 04,f
+bl2,2012,129,34,38,-12,40,14,VfL Bochum,f
+bl2,2012,1067,34,37,-7,39,15,FC Erzgebirge Aue,f
+bl2,2012,177,34,37,-14,35,16,Dynamo Dresden,f
+bl2,2012,119,34,26,-28,38,17,SV Sandhausen,f
+bl2,2012,181,34,19,-29,36,18,Jahn Regensburg,f
+bl2,2013,65,34,68,33,53,1,1. FC Köln,t
+bl2,2013,31,34,62,15,63,2,SC Paderborn 07,f
+bl2,2013,115,34,60,26,64,3,SpVgg Greuther Fürth,f
+bl2,2013,76,34,54,16,55,4,1. FC Kaiserslautern,f
+bl2,2013,105,34,50,13,47,5,Karlsruher SC,f
+bl2,2013,185,34,50,1,45,6,Fortuna Düsseldorf,f
+bl2,2013,125,34,48,-3,38,7,TSV 1860 München,f
+bl2,2013,98,34,48,-5,44,8,FC St. Pauli,f
+bl2,2013,80,34,44,1,48,9,1. FC Union Berlin,f
+bl2,2013,171,34,44,1,34,10,FC Ingolstadt 04,f
+bl2,2013,183,34,44,-3,36,11,VfR Aalen,f
+bl2,2013,119,34,44,-6,29,12,SV Sandhausen,f
+bl2,2013,172,34,41,-5,46,13,FSV Frankfurt,f
+bl2,2013,1067,34,41,-12,42,14,FC Erzgebirge Aue,f
+bl2,2013,129,34,40,-13,30,15,VfL Bochum,f
+bl2,2013,83,34,35,-18,40,16,DSC Arminia Bielefeld,f
+bl2,2013,177,34,32,-17,36,17,Dynamo Dresden,f
+bl2,2013,93,34,25,-24,35,18,Energie Cottbus,f
+bl2,2014,171,34,64,22,53,1,FC Ingolstadt 04,t
+bl2,2014,118,34,59,18,44,2,SV Darmstadt 98,f
+bl2,2014,105,34,58,20,46,3,Karlsruher SC,f
+bl2,2014,76,34,56,14,45,4,1. FC Kaiserslautern,f
+bl2,2014,1635,34,50,8,39,5,RB Leipzig,f
+bl2,2014,74,34,50,3,44,6,Eintracht Braunschweig,f
+bl2,2014,80,34,47,-5,46,7,1. FC Union Berlin,f
+bl2,2014,199,34,46,5,49,8,1. FC Heidenheim 1846,f
+bl2,2014,79,34,45,-5,42,9,1. FC Nürnberg,f
+bl2,2014,185,34,44,-4,48,10,Fortuna Düsseldorf,f
+bl2,2014,129,34,42,-3,52,11,VfL Bochum,f
+bl2,2014,119,34,42,-5,32,12,SV Sandhausen,f
+bl2,2014,172,34,39,-12,41,13,FSV Frankfurt,f
+bl2,2014,115,34,37,-8,34,14,SpVgg Greuther Fürth,f
+bl2,2014,98,34,37,-11,40,15,FC St. Pauli,f
+bl2,2014,125,34,36,-10,41,16,TSV 1860 München,f
+bl2,2014,66,34,36,-15,32,17,Erzgebirge Aue,f
+bl2,2014,183,34,33,-12,34,18,VfR Aalen,f
+bl2,2015,112,34,72,36,75,1,SC Freiburg,t
+bl2,2015,1635,34,67,22,54,2,RB Leipzig,f
+bl2,2015,79,34,65,27,68,3,1. FC Nürnberg,f
+bl2,2015,98,34,53,6,45,4,FC St. Pauli,f
+bl2,2015,129,34,51,16,56,5,VfL Bochum,f
+bl2,2015,80,34,49,6,56,6,1. FC Union Berlin,f
+bl2,2015,105,34,47,-2,35,7,Karlsruher SC,f
+bl2,2015,74,34,46,6,44,8,Eintracht Braunschweig,f
+bl2,2015,115,34,46,-6,49,9,SpVgg Greuther Fürth,f
+bl2,2015,76,34,45,2,49,10,1. FC Kaiserslautern,f
+bl2,2015,199,34,45,2,42,11,1. FC Heidenheim 1846,f
+bl2,2015,119,34,43,-10,40,12,SV Sandhausen,f
+bl2,2015,83,34,42,-1,38,13,DSC Arminia Bielefeld,f
+bl2,2015,185,34,35,-15,32,14,Fortuna Düsseldorf,f
+bl2,2015,125,34,34,-14,32,15,TSV 1860 München,f
+bl2,2015,107,34,32,-22,32,16,MSV Duisburg,f
+bl2,2015,172,34,32,-26,33,17,FSV Frankfurt,f
+bl2,2015,31,34,28,-27,28,18,SC Paderborn 07,f
+bl2,2016,16,34,69,26,63,1,VfB Stuttgart,t
+bl2,2016,55,34,67,19,51,2,Hannover 96,f
+bl2,2016,74,34,66,14,50,3,Eintracht Braunschweig,f
+bl2,2016,80,34,60,12,51,4,1. FC Union Berlin,f
+bl2,2016,177,34,50,7,53,5,Dynamo Dresden,f
+bl2,2016,199,34,46,4,43,6,1. FC Heidenheim 1846,f
+bl2,2016,98,34,45,4,39,7,FC St. Pauli,f
+bl2,2016,115,34,45,-7,33,8,SpVgg Greuther Fürth,f
+bl2,2016,129,34,44,-5,42,9,VfL Bochum,f
+bl2,2016,119,34,42,5,41,10,SV Sandhausen,f
+bl2,2016,185,34,42,-2,37,11,Fortuna Düsseldorf,f
+bl2,2016,79,34,42,-6,46,12,1. FC Nürnberg,f
+bl2,2016,76,34,41,-4,29,13,1. FC Kaiserslautern,f
+bl2,2016,66,34,39,-15,37,14,Erzgebirge Aue,f
+bl2,2016,83,34,37,-4,50,15,DSC Arminia Bielefeld,f
+bl2,2016,125,34,36,-10,37,16,TSV 1860 München,f
+bl2,2016,398,34,34,-9,32,17,Würzburger Kickers,f
+bl2,2016,105,34,25,-29,27,18,Karlsruher SC,f
+bl2,2017,185,34,63,13,57,1,Fortuna Düsseldorf,t
+bl2,2017,79,34,60,22,61,2,1. FC Nürnberg,f
+bl2,2017,104,34,56,27,71,3,Holstein Kiel,f
+bl2,2017,83,34,48,4,51,4,DSC Arminia Bielefeld,f
+bl2,2017,181,34,48,0,53,5,Jahn Regensburg,f
+bl2,2017,129,34,48,-3,37,6,VfL Bochum,f
+bl2,2017,107,34,48,-4,52,7,MSV Duisburg,f
+bl2,2017,80,34,47,8,54,8,1. FC Union Berlin,f
+bl2,2017,171,34,45,2,47,9,FC Ingolstadt 04,f
+bl2,2017,118,34,43,2,47,10,SV Darmstadt 98,f
+bl2,2017,119,34,43,2,35,11,SV Sandhausen,f
+bl2,2017,98,34,43,-13,35,12,FC St. Pauli,f
+bl2,2017,199,34,42,-6,50,13,1. FC Heidenheim 1846,f
+bl2,2017,177,34,41,-10,42,14,Dynamo Dresden,f
+bl2,2017,115,34,40,-11,37,15,SpVgg Greuther Fürth,f
+bl2,2017,66,34,40,-14,35,16,Erzgebirge Aue,f
+bl2,2017,74,34,39,-6,37,17,Eintracht Braunschweig,f
+bl2,2017,76,34,35,-13,42,18,1. FC Kaiserslautern,f
+bl2,2018,65,34,63,37,84,1,1. FC Köln,t
+bl2,2018,31,34,57,26,76,2,SC Paderborn 07,f
+bl2,2018,80,34,57,21,54,3,1. FC Union Berlin,f
+bl2,2018,100,34,56,3,45,4,Hamburger SV,f
+bl2,2018,199,34,55,10,55,5,1. FC Heidenheim 1846,f
+bl2,2018,104,34,49,9,60,6,Holstein Kiel,f
+bl2,2018,83,34,49,2,52,7,DSC Arminia Bielefeld,f
+bl2,2018,181,34,49,1,55,8,Jahn Regensburg,f
+bl2,2018,98,34,49,-7,46,9,FC St. Pauli,f
+bl2,2018,118,34,46,-8,45,10,SV Darmstadt 98,f
+bl2,2018,129,34,44,-1,49,11,VfL Bochum,f
+bl2,2018,177,34,42,-7,41,12,Dynamo Dresden,f
+bl2,2018,115,34,42,-19,37,13,SpVgg Greuther Fürth,f
+bl2,2018,66,34,40,-4,43,14,Erzgebirge Aue,f
+bl2,2018,119,34,38,-7,45,15,SV Sandhausen,f
+bl2,2018,171,34,35,-12,43,16,FC Ingolstadt 04,f
+bl2,2018,78,34,31,-18,35,17,1. FC Magdeburg,f
+bl2,2018,107,34,28,-26,39,18,MSV Duisburg,f
+bl2,2019,83,34,68,35,65,1,DSC Arminia Bielefeld,t
+bl2,2019,16,34,58,21,62,2,VfB Stuttgart,f
+bl2,2019,199,34,55,9,45,3,1. FC Heidenheim 1846,f
+bl2,2019,100,34,54,16,62,4,Hamburger SV,f
+bl2,2019,118,34,52,5,48,5,SV Darmstadt 98,f
+bl2,2019,55,34,48,5,54,6,Hannover 96,f
+bl2,2019,66,34,47,-1,46,7,Erzgebirge Aue,f
+bl2,2019,129,34,46,2,53,8,VfL Bochum,f
+bl2,2019,115,34,44,1,46,9,SpVgg Greuther Fürth,f
+bl2,2019,104,34,43,-3,53,10,Holstein Kiel,f
+bl2,2019,119,34,43,-3,42,11,SV Sandhausen,f
+bl2,2019,181,34,43,-6,50,12,Jahn Regensburg,f
+bl2,2019,36,34,40,-2,46,13,VfL Osnabrück,f
+bl2,2019,98,34,39,-9,41,14,FC St. Pauli,f
+bl2,2019,105,34,37,-11,45,15,Karlsruher SC,f
+bl2,2019,79,34,37,-13,45,16,1. FC Nürnberg,f
+bl2,2019,174,34,34,-20,45,17,SV Wehen Wiesbaden,f
+bl2,2019,177,34,32,-26,32,18,Dynamo Dresden,f
+bl2,2020,129,34,67,27,66,1,VfL Bochum,t
+bl2,2020,115,34,64,25,69,2,SpVgg Greuther Fürth,f
+bl2,2020,104,34,62,22,57,3,Holstein Kiel,f
+bl2,2020,100,34,58,27,71,4,Hamburger SV,f
+bl2,2020,185,34,56,9,55,5,Fortuna Düsseldorf,f
+bl2,2020,105,34,52,7,51,6,Karlsruher SC,f
+bl2,2020,118,34,51,8,63,7,SV Darmstadt 98,f
+bl2,2020,199,34,51,0,49,8,1. FC Heidenheim 1846,f
+bl2,2020,31,34,47,8,53,9,SC Paderborn 07,f
+bl2,2020,98,34,47,-5,51,10,FC St. Pauli,f
+bl2,2020,79,34,44,-5,46,11,1. FC Nürnberg,f
+bl2,2020,66,34,44,-9,44,12,Erzgebirge Aue,f
+bl2,2020,55,34,42,2,53,13,Hannover 96,f
+bl2,2020,181,34,38,-12,37,14,Jahn Regensburg,f
+bl2,2020,119,34,34,-19,41,15,SV Sandhausen,f
+bl2,2020,36,34,33,-23,35,16,VfL Osnabrück,f
+bl2,2020,74,34,31,-29,30,17,Eintracht Braunschweig,f
+bl2,2020,4437,34,25,-33,36,18,Würzburger Kickers,f
+bl2,2021,9,34,65,28,72,1,FC Schalke 04,t
+bl2,2021,134,34,63,22,65,2,SV Werder Bremen,f
+bl2,2021,100,34,60,32,67,3,Hamburger SV,f
+bl2,2021,118,34,60,25,71,4,SV Darmstadt 98,f
+bl2,2021,98,34,57,15,61,5,FC St. Pauli,f
+bl2,2021,199,34,52,-2,43,6,1. FC Heidenheim 1846,f
+bl2,2021,31,34,51,12,56,7,SC Paderborn 07,f
+bl2,2021,79,34,51,0,49,8,1. FC Nürnberg,f
+bl2,2021,104,34,45,-8,46,9,Holstein Kiel,f
+bl2,2021,185,34,44,3,45,10,Fortuna Düsseldorf,f
+bl2,2021,55,34,42,-14,35,11,Hannover 96,f
+bl2,2021,105,34,41,-1,54,12,Karlsruher SC,f
+bl2,2021,102,34,41,-11,41,13,Hansa Rostock,f
+bl2,2021,119,34,41,-12,42,14,SV Sandhausen,f
+bl2,2021,181,34,40,-1,50,15,Jahn Regensburg,f
+bl2,2021,177,34,32,-13,33,16,Dynamo Dresden,f
+bl2,2021,66,34,26,-40,32,17,Erzgebirge Aue,f
+bl2,2021,171,34,21,-35,30,18,FC Ingolstadt 04,f
+bl2,2022,199,34,67,31,67,1,1. FC Heidenheim 1846,t
+bl2,2022,118,34,67,17,50,2,SV Darmstadt 98,f
+bl2,2022,100,34,66,25,70,3,Hamburger SV,f
+bl2,2022,185,34,58,17,60,4,Fortuna Düsseldorf,f
+bl2,2022,98,34,58,16,55,5,FC St. Pauli,f
+bl2,2022,31,34,55,24,68,6,SC Paderborn 07,f
+bl2,2022,105,34,46,3,56,7,Karlsruher SC,f
+bl2,2022,104,34,46,-3,58,8,Holstein Kiel,f
+bl2,2022,76,34,45,-1,47,9,1. FC Kaiserslautern,f
+bl2,2022,55,34,44,-5,50,10,Hannover 96,f
+bl2,2022,78,34,43,-7,48,11,1. FC Magdeburg,f
+bl2,2022,115,34,41,-3,47,12,SpVgg Greuther Fürth,f
+bl2,2022,102,34,41,-16,32,13,Hansa Rostock,f
+bl2,2022,79,34,39,-17,32,14,1. FC Nürnberg,f
+bl2,2022,74,34,36,-17,42,15,Eintracht Braunschweig,f
+bl2,2022,83,34,34,-12,50,16,DSC Arminia Bielefeld,f
+bl2,2022,181,34,31,-24,34,17,Jahn Regensburg,f
+bl2,2022,119,34,28,-28,35,18,SV Sandhausen,f
+bl2,2023,98,34,69,26,62,1,FC St. Pauli,t
+bl2,2023,104,34,68,26,65,2,Holstein Kiel,f
+bl2,2023,185,34,63,32,72,3,Fortuna Düsseldorf,f
+bl2,2023,100,34,58,20,64,4,Hamburger SV,f
+bl2,2023,105,34,55,20,68,5,Karlsruher SC,f
+bl2,2023,55,34,52,15,59,6,Hannover 96,f
+bl2,2023,31,34,52,0,54,7,SC Paderborn 07,f
+bl2,2023,115,34,50,1,50,8,SpVgg Greuther Fürth,f
+bl2,2023,54,34,48,10,69,9,Hertha BSC,f
+bl2,2023,9,34,43,-7,53,10,FC Schalke 04,f
+bl2,2023,198,34,43,-14,49,11,SV 07 Elversberg,f
+bl2,2023,79,34,40,-21,43,12,1. FC Nürnberg,f
+bl2,2023,76,34,39,-5,59,13,1. FC Kaiserslautern,f
+bl2,2023,78,34,38,-8,46,14,1. FC Magdeburg,f
+bl2,2023,74,34,38,-16,37,15,Eintracht Braunschweig,f
+bl2,2023,174,34,32,-14,36,16,SV Wehen Wiesbaden,f
+bl2,2023,102,34,31,-27,30,17,Hansa Rostock,f
+bl2,2023,36,34,28,-38,31,18,VfL Osnabrück,f
+bl2,2024,65,34,61,15,53,1,1. FC Köln,t
+bl2,2024,100,34,59,34,78,2,Hamburger SV,f
+bl2,2024,198,34,58,27,64,3,SV 07 Elversberg,f
+bl2,2024,31,34,55,10,55,4,SC Paderborn 07,f
+bl2,2024,78,34,53,12,64,5,1. FC Magdeburg,f
+bl2,2024,185,34,53,5,57,6,Fortuna Düsseldorf,f
+bl2,2024,76,34,53,1,56,7,1. FC Kaiserslautern,f
+bl2,2024,105,34,52,2,57,8,Karlsruher SC,f
+bl2,2024,55,34,51,5,40,9,Hannover 96,f
+bl2,2024,79,34,48,4,60,10,1. FC Nürnberg,f
+bl2,2024,54,34,44,-2,49,11,Hertha BSC,f
+bl2,2024,118,34,42,1,56,12,SV Darmstadt 98,f
+bl2,2024,115,34,39,-14,45,13,SpVgg Greuther Fürth,f
+bl2,2024,9,34,38,-10,52,14,FC Schalke 04,f
+bl2,2024,188,34,36,-3,40,15,Preußen Münster,f
+bl2,2024,74,34,35,-27,37,16,Eintracht Braunschweig,f
+bl2,2024,564,34,30,-12,36,17,SSV Ulm 1846,f
+bl2,2024,181,34,25,-48,23,18,Jahn Regensburg,f
+bl2,2025,9,34,70,19,50,1,FC Schalke 04,t
+bl2,2025,198,34,62,25,64,2,SV 07 Elversberg,f
+bl2,2025,31,34,62,14,59,3,SC Paderborn 07,f
+bl2,2025,55,34,60,16,60,4,Hannover 96,f
+bl2,2025,118,34,52,12,57,5,SV Darmstadt 98,f
+bl2,2025,76,34,52,5,52,6,1. FC Kaiserslautern,f
+bl2,2025,54,34,51,3,47,7,Hertha BSC,f
+bl2,2025,79,34,46,2,47,8,1. FC Nürnberg,f
+bl2,2025,129,34,44,2,49,9,VfL Bochum,f
+bl2,2025,105,34,44,-11,53,10,Karlsruher SC,f
+bl2,2025,177,34,41,1,54,11,Dynamo Dresden,f
+bl2,2025,104,34,41,-4,44,12,Holstein Kiel,f
+bl2,2025,83,34,39,2,53,13,DSC Arminia Bielefeld,f
+bl2,2025,78,34,39,-6,52,14,1. FC Magdeburg,f
+bl2,2025,74,34,37,-18,36,15,Eintracht Braunschweig,f
+bl2,2025,115,34,37,-19,49,16,SpVgg Greuther Fürth,f
+bl2,2025,185,34,37,-20,33,17,Fortuna Düsseldorf,f
+bl2,2025,188,34,30,-23,38,18,Preußen Münster,f

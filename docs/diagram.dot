@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=LR,bgcolor="white",pad=.1,nodesep=.15,ranksep=.65]
+node [shape=box,style="filled,rounded",fillcolor="#e3f6ed",color="#0a776e",fontname="DejaVu Sans",fontsize=14]
+edge [color="#688198",arrowsize=.7]
+dim_team -> fact_match [label="  home / away  "]
+dim_league -> fact_match
+dim_venue -> fact_match
+fact_match -> fact_goal
+fact_match -> elo_rating
+fact_match -> prediction
+fact_match -> standings [style=dashed]
+standings -> table_validation [style=dashed]
+official -> table_validation [style=dashed]
+elo_rating -> sim_results [style=dashed]
+etl_run_log -> dq_results
+}

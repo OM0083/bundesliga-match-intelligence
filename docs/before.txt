@@ -1,0 +1,25 @@
+
+PostgreSQL stand-alone backend 16.2
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "WindowAgg  (cost=1710.26..2117.92 rows=14824 width=24) (actual time=48.288..81.196 rows=19584 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort  (cost=1710.26..1747.32 rows=14824 width=20) (actual time=48.266..52.548 rows=19584 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: "*VALUES*".column1, fact_match.kickoff_utc, fact_match.match_id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 1687kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Nested Loop  (cost=0.00..683.28 rows=14824 width=20) (actual time=0.116..22.652 rows=19584 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Seq Scan on fact_match  (cost=0.00..349.74 rows=7412 width=24) (actual time=0.112..5.877 rows=9792 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Filter: (is_finished AND (home_goals_ft IS NOT NULL) AND (away_goals_ft IS NOT NULL))"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Values Scan on "*VALUES*"  (cost=0.00..0.03 rows=2 width=8) (actual time=0.001..0.001 rows=2 loops=9792)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Planning Time: 0.829 ms"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Execution Time: 90.231 ms"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 

@@ -1,0 +1,1153 @@
+match_id,minute,scorer_name,prior,margin
+9998,91,Bastian Schweinsteiger,0,1
+10005,89,Sukuta-Pasu,0,-1
+10015,87,Vorsah,0,-1
+10024,90,Helmes,1,0
+10031,89,Rosenthal,0,-1
+10033,88,Petric,1,0
+10034,90,Vidal,0,1
+10038,90,van Buyten,0,-1
+10040,87,Huntelaar,0,-1
+10042,90,Pinola,0,1
+10044,87,Raul,-1,0
+10065,89,R. Guerreiro,0,-1
+10067,90,Sahin,0,-1
+10071,90,Da Silva,-1,0
+10102,90,Cissé,0,-1
+10110,89,Allagui,0,-1
+10112,89,Hanke,0,1
+10120,90,Sigurdsson,-1,0
+10137,87,Eigler,1,0
+10146,90,Dzeko,-1,0
+10147,87,Gekas,0,1
+10152,87,Vukevic,1,0
+10152,92,Frings,0,1
+10155,86,Riether,-1,0
+10164,90,Alaba,-1,0
+10180,90,Pizarro,1,0
+10182,87,Timo Gebhart,0,-1
+10194,90,Jan Movarek,-1,0
+10210,86,Soto,0,-1
+10211,88,Podolski,0,1
+10213,89,Schulz,0,-1
+10225,90,Dante,1,0
+10226,90,Nilsson,0,-1
+10230,90,Hoffer,0,1
+10231,88,Schipplock,0,-1
+10233,89,Sliskovic,1,0
+10234,90,Niedermeier,-1,0
+10238,88,Ribery,0,-1
+10263,89,Polak,-1,0
+10264,87,Schürrle,0,1
+10272,89,Mario Gomez,1,0
+10293,86,Sigurdsson,0,-1
+10392,90,Hensel,0,-1
+10437,87,Paulus,0,-1
+10462,88,Ramos,0,-1
+10472,88,Veigneau,0,-1
+10495,86,B. Auer,-1,0
+10554,86,Sahan,1,0
+10564,86,Schäffler,1,0
+10570,90,Schmidt,0,-1
+10583,89,Appiah,-1,0
+10600,88,Klotz,1,0
+10602,88,Volland,0,-1
+10603,92,Petersen,0,1
+10604,89,Sascha Rösler,0,1
+10608,87,Heidinger,0,-1
+10631,90,Cidimar,1,0
+10642,94,Langkamp,-1,0
+10658,93,Tadic,-1,0
+10672,89,K. Ilsö,1,0
+10687,90,Maltritz,0,-1
+14019,88,Mijatovic,1,0
+14024,90,Gustavo,0,-1
+14028,87,Hunt,0,1
+14037,87,Mc Kenna,0,-1
+14043,86,Raffael,0,1
+14056,87,Haggui,-1,0
+14056,89,Ya Konan,0,1
+14064,90,Pizarro,0,1
+14065,90,Piszczek,0,-1
+14083,88,Callsen-Bracker,0,-1
+14088,87,Schürrle,1,0
+14109,86,Pizarro,0,1
+14112,90,Cisse,0,-1
+14119,90,Reisinger,-1,0
+14130,90,Dembele,1,0
+14140,88,Podolski,1,0
+14158,90,Hubnik,-1,0
+14165,88,M. Ginter,0,1
+14184,89,Harnik,1,0
+14190,88,R. Guerreiro,0,-1
+14191,90,sobiech,1,0
+14195,90,Arnautovic,-1,0
+14222,87,Bunjaku,0,1
+14223,89,Callsen-Bracker,1,0
+14243,88,De Camargo,0,-1
+14251,90,Verhaegh,1,0
+14258,90,gendner,1,0
+14286,88,Langkamp,0,-1
+14290,90,Ribery,0,-1
+14317,89,Matmour,0,-1
+14326,88,Ginczek,0,1
+14372,89,Idrissou,1,0
+14391,88,Merkel,1,0
+14398,90,Ginczek,0,1
+14400,88,Tese,0,-1
+14401,86,Aquaro,0,1
+14401,90,Mavraj,1,0
+14435,90,Occean,1,0
+14438,90,Jovanovic,0,1
+14454,91,Exslager,0,-1
+14563,87,Volland,-1,0
+14614,90,Bartels,0,1
+14616,90,Peitz,0,-1
+14623,90,Vogt,-1,0
+14628,86,Biliskov,0,1
+19371,86,Meha,0,-1
+19371,88,Allagui,-1,0
+19374,86,Zuck,0,1
+19374,91,Pfertzel,1,0
+19377,87,Sanogo,1,0
+19380,89,Dorn,1,0
+19404,87,Kapllani,0,1
+19412,90,Schäffler,0,1
+19413,86,Heubach,0,-1
+19413,90,Sanogo,-1,0
+19433,90,Wießmeier,0,-1
+19457,92,Kapllani,-1,0
+19469,90,Maroh,1,0
+19469,90,Bigalke,0,-1
+19470,88,Idrissou,1,0
+19485,89,Dedic,-1,0
+19550,88,Ujah,0,1
+19550,90,Bicakcic,1,0
+19568,90,Clemens,0,1
+19571,87,Riedel,0,-1
+19576,86,Ronny,-1,0
+19578,86,Merkel,-1,0
+19598,89,Perthel,1,0
+19610,90,Ginczek,0,-1
+19614,89,Kamavuaka,1,0
+19614,90,Bruns,0,1
+19628,90,Abe,-1,0
+19631,87,Royer,0,1
+19632,90,Tschauner,-1,0
+19641,90,Strohdiek,-1,0
+19648,92,Przybylko,0,1
+19662,90,Bomheuer,-1,0
+19667,88,Ronny,1,0
+19667,90,Wagner,0,-1
+19668,89,Reichwein,1,0
+19670,90,Vrancic,0,-1
+19693,87,Brooks,-1,0
+19704,90,Dost,0,-1
+19724,92,Huszti,0,1
+19740,90,Dominguez,-1,0
+19767,88,castro,-1,0
+19771,89,Joselu,0,1
+19771,90,L. Sobiech,1,0
+19775,86,Sam,0,-1
+19790,90,Schipplock,0,1
+19830,86,Draxler,-1,0
+19833,89,Szalai,0,1
+19851,88,Petersen,-1,0
+19875,90,Djurdjic ,0,-1
+19887,87,Krmas,0,1
+19888,86,Herrmann,-1,0
+19892,90,Polter,-1,0
+19911,86,Bender,0,1
+20170,86,Boateng,0,1
+20171,87,Wollscheid,0,-1
+20199,86,Naldo,-1,0
+20204,87,Raffael,-1,0
+20216,88,Pinto,0,-1
+20227,91,Schipplock,1,0
+20241,88,Reus,1,0
+20246,90,Kießling,0,-1
+20247,90,Rodríguez,-1,0
+23728,89,Kiyotake,-1,0
+23772,86,Höfler,-1,0
+23821,89,Werner,0,1
+23827,89,Huszti,0,1
+23849,88,Milik,-1,0
+23851,86,Jansen,1,0
+23861,93,Noveski,-1,0
+23886,91,Neustädter,0,-1
+23887,86,Drmic,1,0
+23922,86,Garcia,0,1
+23938,88,Choupo-Moting,0,1
+23946,86,Höwedes,1,0
+23954,91,Bargfrede,1,0
+23969,92,Diouf,-1,0
+23977,93,Thiago,0,-1
+23981,92,Okazaki,0,-1
+23987,87,Saller,0,-1
+23991,90,Klaus,0,1
+24015,88,Obraniak,-1,0
+24023,87,Wagner,0,-1
+24043,89,Meier,0,1
+24048,86,Kreilach,-1,0
+24048,88,Maltritz,0,-1
+24056,91,Stoppelkamp,0,1
+24068,93,Przybylko,1,0
+24092,89,Modeste,0,-1
+24113,90,Prödl,0,-1
+24114,89,Naldo,0,1
+24128,89,Arango,-1,0
+24130,86,Ya Konan,0,1
+24156,91,Olic,0,-1
+24161,94,Bobadilla,0,-1
+24163,92,Pizarro,0,1
+24179,86,Drexler,0,-1
+24180,91,Schönfeld,-1,0
+24185,88,Maier,0,1
+24186,88,Hübner,-1,0
+24194,86,Terodde,0,1
+24198,87,Hille,0,1
+24222,94,Adler,0,1
+24224,86,Kringe,0,-1
+24233,90,Brecko,0,-1
+24269,91,Klingbeil,1,0
+24291,86,Stahl,0,1
+24297,92,Aouida,1,0
+24305,87,Yelen,1,0
+24309,90,Stoppelkamp,1,0
+24320,86,"Jovanovic, R.",0,-1
+24324,90,Przybylko,-1,0
+24328,93,Michel,1,0
+24355,86,Azemi,1,0
+24356,86,"Osako, Yuya",-1,0
+24367,87,Mavraj,0,1
+24371,88,Bartels,0,1
+24377,88,Halfar,1,0
+24382,86,Möhrle,0,1
+24385,91,Mattuschka,-1,0
+24387,90,Martin Latka,1,0
+24399,86,Benatelli,0,1
+24399,92,"Osako, Yuya",1,0
+24407,89,Hünemeier,1,0
+24413,90,Salger,0,-1
+24435,89,Nazarov,-1,0
+24450,89,Kringe,-1,0
+24450,97,Jenssen,0,-1
+24461,87,Banovic,-1,0
+24465,91,Azemi,1,0
+24472,90,Bülow,0,-1
+27789,89,Kramer,-1,0
+27795,87,Hünemeier,0,1
+27795,94,Koo,1,0
+27798,86,Kadlec,1,0
+27809,89,Olic,1,0
+27818,90,Ronny,1,0
+27824,86,Immobile,-1,0
+27827,90,Vestergaard,-1,0
+27845,90,Karl-Heinz Lappe,-1,0
+27847,88,Alexander Bieler,-1,0
+27853,90,"Sobiech, L.",0,1
+27864,86,Leandro,-1,0
+27890,90,Wooten,0,1
+27948,87,Jakub Sylvestr,-1,0
+28014,89,Mathis Bolly,0,1
+28018,86,Okotie,1,0
+28035,90,Piazon,0,-1
+28040,87,Moritz Stoppelkamp,0,-1
+28040,90,Bellarabi,-1,0
+28069,88,Madlung,0,1
+28086,88,Bell,-1,0
+28090,86,Ndjeng,0,-1
+28113,90,Esswein,0,-1
+28115,89,Kachunga,-1,0
+28124,87,Firmino,0,1
+28126,88,Selke,-1,0
+28133,91,Meier,-1,0
+28143,90,Joselu,1,0
+28145,90,Arjen Robben,0,-1
+28161,88,de Bruyne,1,0
+28175,93,Dost,0,-1
+28176,91,Xhaka,0,1
+28177,93,Rudy,0,1
+28183,92,Prödl,1,0
+28186,94,Hitz,-1,0
+28189,92,Hrgota,1,0
+28198,88,Kalou,0,1
+28216,90,Matip,1,0
+28226,88,Lehmann,-1,0
+28242,86,Vestergaard,1,0
+28242,91,Ginczek,0,1
+28257,90,Kruse,0,1
+28265,89,Klein,0,1
+28268,87,Kacar,0,-1
+28279,90,Kacar,-1,0
+28282,88,Hünemeier,0,1
+28289,89,Petersen,0,1
+28323,91, Kapllani,1,0
+28326,92, Rosenthal,0,1
+33247,89,Djourou,0,1
+33248,86,Russ,-1,0
+33252,90,Robert Lewandowski,0,-1
+33289,90,T. Müller,0,1
+33296,92,Ujah,0,-1
+33303,93,Hartmann,0,-1
+33314,87,Gregoritsch,0,-1
+33317,90,Sulu,1,0
+33331,90,Werner,1,0
+33334,93,Meyer,0,1
+33345,90,Mehmedi,0,1
+33348,88,Lasogga,0,-1
+33356,90,Muto,1,0
+33374,88,Ya Konan,1,0
+33375,89,Stiepermann,0,1
+33377,86,Kraus,0,1
+33382,87,Polak,0,1
+33392,87,Deville,1,0
+33421,87,Johnson,1,0
+33426,91,Rodriguez,-1,0
+33426,93,Kagawa,0,-1
+33432,96,Uth,1,0
+33437,92,Caiuby,0,1
+33443,86,Oscar Wendt,0,1
+33447,90,Modeste,0,1
+33455,90,Meier,0,1
+33464,88,Kravetz,0,1
+33538,89,Pizarro,-1,0
+33570,86,Cordoba,0,-1
+33580,93,Calhanoglu,1,0
+33619,90,Finnbogason,1,0
+33651,93,Schürrle,-1,0
+33665,90,Volland,-1,0
+33711,88,Hartmann,0,1
+33714,87,Hong,0,-1
+33720,93,Stiepermann,1,0
+33732,92,Freis,0,1
+33760,89,Baier,1,0
+33771,88,Djilobodji,0,1
+33960,90,Hufnagel,-1,0
+33965,92,van Duinen,1,0
+33975,91,Schahin,0,1
+33981,89,Burgstaller,-1,0
+33986,93, Valentini ,1,0
+33987,89,Petersen,0,-1
+33987,91,Manzon,-1,0
+33998,93,Dedic,1,0
+34000,94,Kessel,-1,0
+34010,91,Rzatkowski,0,1
+34018,88,Halimi,1,0
+34041,91,Guede,0,-1
+39651,93,Nicolss Höfler,1,0
+39651,95,Julian Schieber,0,1
+39655,90,Marcel Sabitzer,1,0
+39657,91,Joel Pohjanpalo,0,1
+39663,90,Sandro Sirigu,0,1
+39665,89,Naby Keita,0,1
+39680,87,Yunus Malli,1,0
+39680,92,Pablo De Blasis,0,-1
+39681,90,Denys Oliinyk,-1,0
+39686,92,Chicharito,0,-1
+39688,88,J. Kimmich,0,-1
+39690,86,Lennart Thy,-1,0
+39690,90,Gebre Selassie,0,1
+39692,92,Michael Hector,-1,0
+39716,91,Christian Pulisic,1,0
+39734,86,Raúl Bobadilla,0,-1
+39740,90,Marcel Risse,0,-1
+39744,90,Aymen Barkok,0,-1
+39759,91,Salomon Kalou,0,-1
+39767,89,Kießling,0,-1
+39769,90,Marco Reus,1,0
+39773,86,Nils Petersen,0,1
+39790,87,S. Gnabry,1,0
+39793,92,"Burgstaller, Guido",0,1
+39799,91,Robert Lewandowski,0,-1
+39817,93,Bobadilla,0,1
+39821,90,Arturo Vidal,0,-1
+39831,97,Robert Lewandowski,1,0
+39877,87,Mario Gomez,0,-1
+39877,89,"Kai Havertz
+ ",-1,0
+39878,91,Lewis Holtby,0,1
+39895,93," Poulsen, Yussuf",0,1
+39906,93,Jerome Gondorf,0,1
+39909,87,Marco Fabian,0,1
+39910,87,Max Kruse,0,-1
+39912,94,Kerem Demirbay,1,0
+39913,87,R. Guerreiro,0,-1
+39915,89,Stenzel,0,1
+39922,90,Hübner,0,1
+39929,94,Hahn,-1,0
+39940,92,Lasogga,1,0
+39943,91,David Alaba,1,0
+39943,95,Arjen Robben,0,-1
+39946,90, D. Blum,-1,0
+39949,88,L. Waldschmidt,0,1
+39951,89,Aubameyang,0,1
+39952,90,"Heller, Marcel",1,0
+39968,87,Gentner,0,1
+39974,89,Gordon,1,0
+39975,90,Testroet,-1,0
+39988,94,Franke,0,1
+39990,89,Benattelli,0,-1
+40181,90,Cenk Sahin,0,1
+40193,91,Schuppan,1,0
+40198,93,Burgstaller,0,-1
+40209,90,Wooten,1,0
+40263,90,Breitkreuz,0,-1
+40321,89,Hovland,-1,0
+40331,90,Tripic,0,1
+40357,90,Burgstaller,0,1
+40605,90,Nyman,1,0
+40606,86, Liendl,0,1
+40607,90,Dimitrij Nazarov,0,1
+40623,90,Bülow,0,1
+40632,87,,0,1
+40635,90,Klos,-1,0
+40647,87,Przybylko,1,0
+40649,90,Bebou,0,-1
+40657,89,Hernandez,0,-1
+40658,88,Dursun,1,0
+40667,90,Reichel,0,1
+40683,92,Kamitski,1,0
+40688,86,Stefan Kutschke,0,1
+40694,90,Reichel,0,1
+40697,90,Öz. Yildirim,-1,0
+40703,89,Terodde,0,-1
+40704,87,Buchtmann,0,1
+40713,90,Nazarov,-1,0
+40723,90,Klein,0,-1
+40726,90,Dursun,1,0
+40729,89,Rolim,0,-1
+40734,90,Schauerte,-1,0
+45451,90,Mark Uth,1,0
+45452,89,Cordova,-1,0
+45480,92,Uth,0,-1
+45494,90,Eden Hazard,0,1
+45496,93,Haller,0,1
+45502,89,Vogt,1,0
+45507,89,"Rebic, Ante",0,-1
+45508,90,Akolo,0,1
+45515,89,N. Füllkrug,0,-1
+45517,90,Uduokhai,-1,0
+45522,93,Origi,1,0
+45532,89,Haller,0,1
+45537,91,Uth,-1,0
+45545,94,Naldo,1,0
+45564,86,Berggreen,1,0
+45565,90,N. Petersen,1,0
+45565,90,Petersen,0,-1
+45568,91, Kalou,1,0
+45581,89,Pulisic,0,1
+45584,93,,1,0
+45586,95,Naldo,1,0
+45587,93,Finnbogason,-1,0
+45592,95,Terodde,0,1
+45604,86,N. Füllkrug,1,0
+45609,90,Toljan,-1,0
+45620,89,Lookman,0,-1
+45621,90,Junuzovic,0,-1
+45623,86,Kostic,-1,0
+45643,91,Robert Lewandowski,0,-1
+45648,86,van Drongelen,0,1
+45663,91,Blum,1,0
+45663,94,M. Batshuayi,0,1
+45675,90,M. Ginter,-1,0
+45679,86,Knoche,0,-1
+45706,91,N. Füllkrug,1,0
+45718,87,Selke,-1,0
+45719,87,Bittencourt,1,0
+45719,90,L. Höler,0,1
+45746,88,L. Röser,0,1
+45750,90,Šporar,0,1
+45751,95,Ducksch,-1,0
+45767,90,Behrens,-1,0
+45771,93,Flum,0,1
+45773,88,Hinterseer,0,1
+45774,90, Hennings,0,-1
+45777,88,Stark,0,-1
+45780,86,Kruse,0,-1
+45783,86,Widemann,-1,0
+45783,88,Mees,0,-1
+45784,90,Neuhaus,0,1
+45787,90,Vucur,0,1
+45806,90,Kempe,-1,0
+45820,86,Kerschbaumer,0,-1
+45828,87,Steininger,0,1
+45836,90,Schneider,1,0
+45849,86,Iljutcenko,-1,0
+45851,90, Schönfeld,-1,0
+45852,90, Polter,0,1
+45854,90,Benito Raman,0,1
+45854,90, Schnatterer,1,0
+45857,90,Voglsammer,1,0
+45862,88,Spalvis,0,-1
+45866,88,Mühling,1,0
+45867,90,Putaro,-1,0
+45870,90, Rosenthal,-1,0
+45881,90, Schnatterer,0,1
+45882,87,Hinterseer,0,1
+45899,90,Altintop,1,0
+45902,90,John Verhoek,1,0
+45921,90,Onuegbu,-1,0
+45922,88,Nietfeld,0,1
+45955,89,Avevor,0,1
+45965,90,Voglsammer,1,0
+45969,86,Mwene,0,1
+45977,90,Kerschbaumer,0,1
+45980,90,Kittel,0,1
+45982,89,Knoll,1,0
+46027,90, Hennings,0,-1
+46032,90,Klos,0,1
+46044,86,Kempe,0,1
+46046,90,Skarke,-1,0
+46047,87,Wurtz,-1,0
+46048,90,Ayhan,0,-1
+51127,94,Daniel Ginczek,0,1
+51134,90,Rashica,0,-1
+51142,92,Misidjan,1,0
+51144,87,Anthony Ujah,-1,0
+51144,93,Maxim,0,1
+51145,87,Malli,-1,0
+51145,91,Duda,0,-1
+51145,93,Mehmedi,-1,0
+51146,86,Nelson,1,0
+51146,89,Lukebakio,0,1
+51156,87,F.Götze,1,0
+51176,87,Gregoritsch,1,0
+51176,96,Alcacer,0,1
+51184,94,Bellarabi,-1,0
+51193,91, Kalou,1,0
+51200,92,Haller,1,0
+51201,89,L. Höler,1,0
+51207,88,"Mühl, Lukas",1,0
+51219,90,Lukebakio,1,0
+51223,87,Lazaro,-1,0
+51225,90,Augustinsson,1,0
+51244,86,Brosinski,-1,0
+51267,88,Bruma,0,1
+51270,89,Gerhardt,0,-1
+51279,89,Raman,0,-1
+51294,90,Florian Niederlechner,1,0
+51299,86,Ishak,-1,0
+51301,87,Belfodil,1,0
+51306,87,L. Waldschmidt,-1,0
+51314,96,Pizarro,1,0
+51320,89,Willi Orban,-1,0
+51330,89,Haller,-1,0
+51330,96,Paciencia,0,1
+51341,87,"Kai Havertz
+ ",0,-1
+51351,90,Reus,0,-1
+51355,91,Alcacer,0,1
+51364,99,Jovic,0,-1
+51389,90,John Brooks Jr.,-1,0
+51414,93, Kalou,0,-1
+51421,86,Mukiele,1,0
+51421,88,Pizarro,0,1
+51423,90,Boetius,0,1
+51489,87,Felix Kroos,0,1
+51511,90,Boeder,1,0
+51514,88,,0,1
+51527,90,Kempe,-1,0
+51532,90,Serra,-1,0
+51543,90,G. Prömel,0,1
+51544,90,Massimo,1,0
+51544,90,Hartherz,0,-1
+51545,90,Neudecker,0,1
+51548,88,Daschner,1,0
+51563,90, Allagui ,0,1
+51565,90,Nazarov,0,1
+51566,90,M. Bülter,-1,0
+51568,88,Mörschel,-1,0
+51577,90,Al Ghaddioui,1,0
+51579,90,Matip,-1,0
+51585,86,Lasogga,0,1
+51586,88,Thesker,-1,0
+51601,90,Al Ghaddioui,0,-1
+51602,90,Zolinski,-1,0
+51603,90,Abdullahi,1,0
+51617,86,J. Müller,1,0
+51652,89,Dursun,0,1
+51675,90,H. Wahl,-1,0
+51677,89,Sebastian Andersson,0,-1
+51696,92,Enis Hajri,0,1
+51719,86,Röser,-1,0
+51724,90,Wooten,0,-1
+51730,90,Türpitz,0,-1
+51740,90,Lukas Hinterseer,0,1
+51746,87,Heller,0,-1
+51752,88, Kevin Wolze,-1,0
+51763,90,Dimitrij Nazarov,0,1
+55287,87,Kaderabek,0,1
+55293,86,A.Hakimi,0,-1
+55299,86,Paciencia,0,1
+55301,90,"Skhiri, E.",0,-1
+55308,88,St. Juste,0,1
+55315,89,Marcus Thuram,0,1
+55317,88,Thomas Delaney,-1,0
+55321,89,Harit,0,1
+55335,89,Andre Silva,0,1
+55335,90,Rashica,1,0
+55337,90,M.Akanji,-1,0
+55338,90,"Hector, Jonas",1,0
+55346,92,Finnbogason,-1,0
+55362,90,Nils Petersen,1,0
+55366,87,Sebastian Polter,0,1
+55374,98,Jürgen Locadia,0,-1
+55376,90,Marco Reus,-1,0
+55388,88,Rouwen Hennings,1,0
+55391,87,Serdar,0,1
+55392,86,Cordoba,-1,0
+55397,92,R. Bensebaini,0,1
+55398,86,Sebastian Rode,-1,0
+55399,90,Sven Michel,0,-1
+55404,91,Maximilian Arnold,0,1
+55418,90,"Zirkzee, J.",0,-1
+55423,87,A. Kramaric,0,1
+55424,90,"Thommy, Erik",0,1
+55426,94,Alario,0,-1
+55443,90,Lukebakio,0,-1
+55449,90,"Nkunku, C.",-1,0
+55451,93,Chandler,1,0
+55474,87,M. Bülter,-1,0
+55474,94,Bellarabi,0,-1
+55475,88,Robert Lewandowski,0,1
+55477,92,L.Ribeiro,1,0
+55508,91,Daniel Ginczek,0,-1
+55518,91,Cordoba,-1,0
+55539,92,Strohdiek,1,0
+55545,86,Anthony Modeste,0,-1
+55545,88,"Max, Philipp",-1,0
+55547,86,Leon Goretzka,0,1
+55550,95,Haaland,0,-1
+55557,92,André Hoffmann,1,0
+55590,89,,0,-1
+55601,90,Nicolás González,0,1
+55607,89,Philip Türpitz,0,1
+55616,90,,-1,0
+55634,90,"Green, Julian",0,1
+55642,88,Florian Ballas,0,1
+55643,88,Aziz Bouhaddouz,-1,0
+55647,91,Al Ghaddioui,0,-1
+55659,87,Andreas Albers,0,-1
+55673,90,Jan-Marc Schneider,1,0
+55677,87,Dario Dumic,0,1
+55681,90,Hendrik Weydandt,0,-1
+55681,90,Daniel Gordon,-1,0
+55686,90,Marvin Pourie,1,0
+55689,88,S. Schimmer,1,0
+55690,90,Törles Knöll,-1,0
+55693,90,Timo Letschert,1,0
+55695,88,Dursun,-1,0
+55695,90,Dursun,0,1
+55695,94,Andreas Albers,1,0
+55697,90,Aziz Bouhaddouz,0,1
+55702,94,Kinsombi,0,1
+55722,90,Marvin Wanitzek,0,-1
+55722,90,Joan Simun Edmundsson,-1,0
+55727,90,Stefan Thesker,1,0
+55729,86,Veerman,0,1
+55754,87,Cedric Teuchert,0,1
+55754,90,Benedikt Röcker,1,0
+55772,90,Joel Pohjanpalo,1,0
+55780,90,Marcos Álvarez,1,0
+55782,89,Dumic,0,-1
+55786,90,Vitaly Janelt,0,-1
+55795,90,Philip Türpitz,1,0
+55826,90,Gonzalo Castro,0,1
+58580,86,Drexler,-1,0
+58580,92,A. Kramaric,0,-1
+58595,88,Jessic Ngankam,1,0
+58595,93,Robert Lewandowski,0,1
+58642,88, Dragovic,0,-1
+58644,88,Caligiuri,1,0
+58648,93,Kempf,1,0
+58670,93,Marco Richter,-1,0
+58678,88,Wout Weghorst,0,1
+58681,95,Lars Stindl,1,0
+58686,93,Kalajdzic,-1,0
+58689,93,Robert Lewandowski,0,-1
+58690,86,R. Sessegnon,0,-1
+58692,90,A. Dinkci,0,-1
+58720,96,S. Wamangituka,-1,0
+58721,88,Cedric Teuchert,0,1
+58732,93,J. Thielmann,0,-1
+58760,92,K. Stöger,1,0
+58770,95,E. Tapsoba,1,0
+58771,86,K. Stöger,0,-1
+58782,93,A.Sorloth,0,1
+58788,88,L. Goretzka,0,1
+58792,87,D. Lukebakio,0,1
+58811,91,E. Haaland,1,0
+58816,87,A. Silva,0,-1
+58828,91,L. Barreiro,0,-1
+58860,87,J. Sancho,0,1
+58861,86,A. Hrustic,-1,0
+58879,87,A. Toure,0,1
+58880,91,A. Kramaric,0,1
+58881,86,S. Bornauw,0,1
+58883,92,M. Kruse,0,1
+59311,86,Kyereh,1,0
+59327,86,Mühling,0,1
+59328,92,Bauer,1,0
+59329,93,Rapp,0,-1
+59333,86, Hennings,-1,0
+59342,95,Zalazar,1,0
+59353,93,Proschwitz,0,1
+59355,92,Kempe,0,-1
+59358,92,Otto,1,0
+59365,91,Mees,-1,0
+59368,94,Kühlwetter,1,0
+59376,90,Kühlwetter,0,1
+59388,88,Hofmann,0,-1
+59390,89,Kownacki,0,1
+59396,92,Asger Sörensen,0,1
+59397,87,Simon Terodde,0,-1
+59400,89,S. Makienok,-1,0
+59442,92,I. Matanovic,0,-1
+59460,88,A. Albers,0,-1
+59473,87,R. Zalazar,0,-1
+59478,97,K. Caliskaner,-1,0
+59494,90,F. Holland,-1,0
+59494,93,N. Rapp,0,-1
+59497,91,D. Srbeny,-1,0
+59527,93,L. Dietz,1,0
+59537,90,K. Pröger,-1,0
+59538,90,M. Daehli,0,-1
+59547,88,D. Kyereh,0,1
+59553,90,P. Ochs,1,0
+59553,92,R. Tesche,0,1
+59571,91,F. Kroos,0,1
+59586,90,D. Abiama,-1,0
+59588,92,B. Gueye,1,0
+59598,90,M. Bauer,0,-1
+59600,86,B. Hrgota,0,1
+59605,95,S. Appelkamp,0,1
+60860,88,L. Nmecha,0,-1
+60863,86,P. Wimmer,-1,0
+60866,90,M. Dabbur,1,0
+60866,91,E. Haaland,0,1
+60875,88,O. Marmoush,1,0
+60876,89,R. Czichos,-1,0
+60898,88,K. Behrens,0,1
+60924,93,W. Faghir,-1,0
+60931,94,Tuta,-1,0
+60937,92,Cedric Itten,-1,0
+60937,94,R. Borre,0,-1
+60938,90,R. Andrich,1,0
+60939,86,A. Modeste,-1,0
+60955,95,Ndicka,0,1
+60957,97,M. Gregoritsch,1,0
+60972,88,J. Brandt,1,0
+60974,95,Richards,0,-1
+60988,89,A. Modeste,0,-1
+60995,91,K. Akpoguma,-1,0
+60996,89,A. Modeste,0,1
+61001,87,J. Bellingham,1,0
+61001,89,M. Dahoud,0,-1
+61002,94,B. Lasme,1,0
+61049,88,M. Ingvartsen,0,1
+61050,93,Löwen,1,0
+61059,90,C. Baumgartner,0,1
+61066,87,A. Witsel,0,-1
+61067,90,Angelino,-1,0
+61075,87,N. Schlotterbeck,0,1
+61078,90,S. Kalajdzic,1,0
+61087,86,Paulinho,0,-1
+61118,93,L. Stindl,1,0
+61122,86,S. Michel,1,0
+61122,89,K. Behrens,0,-1
+61124,91,J. Nilsson,-1,0
+61131,89,C. Führich,-1,0
+61134,89,"Bello, G.",0,1
+61142,93,W. Orban,1,0
+61144,88,J. Haberer,1,0
+61144,97,E. Palacios,0,1
+61148,92,W. Endo,0,1
+61149,88,T. Awoniyi,0,1
+61163,86,M. Heyer,0,-1
+61175,94,K. Narey,-1,0
+61175,96,M. Eggestein,0,-1
+61182,86,Hartel,1,0
+61195,88,H. Weydandt,0,1
+61197,87,K. Peterson,-1,0
+61623,87,J. Bachmann,1,0
+61623,96,M. Heyer,0,1
+61624,88,P. Hofmann,-1,0
+61626,90,R. Leipertz,0,1
+61630,86,L. Fröde,0,1
+61634,88,M. Wanitzek,0,-1
+61647,87,G. Bussmann,1,0
+61647,90,A. Albers,0,1
+61657,94,D. Carlson,1,0
+61665,95,M. Kaminski,0,-1
+61672,94,T. Doyle,0,-1
+61677,92,N. Füllkrug,1,0
+61682,89,O. Hüsing,0,1
+61689,92,F. Muslija,1,0
+61693,88,L. Bittencourt,0,-1
+61696,91,N. Füllkrug,-1,0
+61701,93,E. Shuranov,0,-1
+61708,92,R. Leipertz,0,-1
+61720,93,B. Ajdini,-1,0
+61733,87,Ko Itakura,1,0
+61745,93,E. Amenyido,-1,0
+61753,86,Ö. Toprak,0,-1
+61761,93,J. Sterner,0,1
+61772,90,K. Wriedt,0,-1
+61789,93,M. Correia,-1,0
+61792,90,M. Honsak,0,-1
+61796,96,N. Fröling,0,-1
+61801,88,T. Handwerker,0,1
+61808,93,R. Schallenberg,-1,0
+61816,93,R. Glatzel,1,0
+61830,89,S. Gonther,1,0
+61830,91,A. Poulsen,0,1
+61844,86,L. Schleimer,-1,0
+61844,88,S. Terodde,0,-1
+61854,91,J. Bachmann,-1,0
+61866,89,A. Albers,-1,0
+61866,90,J. Vagnoman,0,-1
+61870,90,T. Duman,1,0
+61872,90,S. Terodde,0,-1
+61880,95,M. Akoto,1,0
+63557,92,K. Kraus,0,1
+63567,90,K. Schumacher,0,-1
+63573,95,J. Irvine,1,0
+63582,86,O. Vilhelmsson,0,-1
+63591,87,L. Cueto,0,1
+63597,90,P. Breier,0,1
+63599,90,J. Beste,1,0
+63599,90,T. Kleindienst,0,-1
+63608,89,M. Beier,1,0
+63619,88,L. Lobinger,-1,0
+63619,90,J. Serra,0,-1
+63624,90,Philipp Klement,1,0
+63628,88,A. Zhirov,1,0
+63628,89,A. Donkor,0,1
+63633,90,J. de Wijs,0,1
+63660,90,K. Duah,-1,0
+63663,90,K. Caliskaner,-1,0
+63673,90,P. Hercher,-1,0
+63682,90,J. Nikolaou,0,1
+63683,90,B. Kanuric,0,1
+63686,87,P. Owusu,0,-1
+63694,88,J. Beste,0,1
+63697,90,F. Evina,-1,0
+63698,86,D. Kownacki,0,-1
+63704,86,K. Duah,0,1
+63716,88,C. Teuchert,1,0
+63717,88,J. Medic,0,-1
+63720,90,P. Tietz,0,1
+63722,88,B. Jatta,1,0
+63724,86,M. Kwarteng,0,-1
+63728,90,R. Ache,0,1
+63734,90,D. Elfadli,-1,0
+63745,90, Leipertz,0,-1
+63749,90,A. Yildirim,1,0
+63749,90,S. Schimmer,0,1
+63752,96,P. Klement,0,-1
+63759,90,N. Fröling,-1,0
+63764,88,D. Hanslik,0,-1
+63780,90,"Ito, Tatsuya",-1,0
+63791,90,R. Malone,1,0
+63797,88,P. Tietz,0,-1
+63808,94,I. Pherai,0,1
+63812,88,L. Hinterseer,1,0
+63814,92,R. Königsdörffer,0,-1
+63829,90,L. Tempelmann,0,1
+63834,86,M. Kwarteng,0,1
+63835,87,K. Redondo,0,1
+63835,90,A. Seydel,1,0
+63838,94,R. Hack,1,0
+63839,87,T. Kleindienst,0,1
+63847,90,S. Conteh,0,-1
+63847,90,D. Nemeth,-1,0
+63851,86,H. Nielsen,0,1
+63860,90,K. Duah,0,-1
+63877,88,M. Dabbur,0,1
+63880,93,M. Bülter,-1,0
+63881,90,O. Burke,-1,0
+63882,93,J.-S. Lee,0,-1
+63885,93,N. Schmidt,1,0
+63885,95,O. Burke,0,-1
+63903,87,N. Füllkrug,0,-1
+63910,90,S. Guirassy,1,0
+63921,88,L. Maina,1,0
+63925,94,A. Caci,-1,0
+63936,91,Y. Gerhardt,0,1
+63940,95,A. Modeste,-1,0
+63943,86,N. Füllkrug,0,-1
+63955,90,H. Novoa,1,0
+63961,88,W. Kanga,0,1
+63969,91,W. Anton,0,1
+63970,97,D. Doekhi,0,1
+63988,98,K. Mavropanos,0,1
+64007,89,D. Doekhi,0,1
+64011,90,J. Kimmich,-1,0
+64014,90,A. Kramaric,-1,0
+64015,90,G. Reyna,0,-1
+64045,88,F. Jensen,0,1
+64074,89,R. Doan,0,1
+64081,93,M. Bülter,1,0
+64085,89,M. Ducksch,1,0
+64087,96,K. Onisiwo,-1,0
+64098,90,F. Nmecha,-1,0
+64107,87,J. Stage,1,0
+64107,90,N. Weiper,0,1
+64107,90,N. Füllkrug,1,0
+64113,92,G. Reyna,0,-1
+64113,97,Silas Wamangituka,-1,0
+64131,93,D. Drexler,0,1
+64142,102,M. Bülter,0,-1
+64149,87,W. Orban,-1,0
+64149,96,D. Szoboszlai,0,1
+64154,90,L. Stindl,1,0
+64157,90,K. Schlotterbeck,1,0
+64163,96,N. Süle,-1,0
+64165,90,Éric Dina-Ebimbe,0,1
+64166,89,Jamal Musiala,0,-1
+66631,88,D. Malen,0,1
+66637,97,T. Cvancara,1,0
+66641,96,M. Philipp,0,1
+66642,91,O. Marmoush,1,0
+66646,88,A. Kramaric,0,-1
+66651,87,N. Nkounkou,-1,0
+66652,87,M. Tel,0,-1
+66657,86,Goretzka,0,1
+66657,94,E. Palacios,1,0
+66659,88,M. Hummels,0,-1
+66689,88,J. Scally,-1,0
+66690,91,J. Stage,-1,0
+66690,92,M. Bülter,0,-1
+66708,96,T. Krauß,1,0
+66713,90,V. Grifo,-1,0
+66730,88,"Kevin Volland
+ ",-1,0
+66769,93,A. Buta,-1,0
+66769,97,"Koch, Robin",0,1
+66771,86,T. Skarke,1,0
+66774,92,M. Ginter,0,1
+66781,93,N. Stark,1,0
+66782,90,E. Palacios,0,-1
+66785,91,P. Hincapie,0,-1
+66792,90,C. Klarer,-1,0
+66808,91,E. Demirovic,1,0
+66816,94,A. Kramaric,-1,0
+66821,90,M. Gregoritsch,-1,0
+66829,90,H. Kane,0,1
+66833,92,O. Marmoush,-1,0
+66839,87,L. Höler,-1,0
+66867,88,R. Andrich,-1,0
+66867,90,P. Schick,0,1
+66873,98,D. Undav,-1,0
+66880,90,S. Tigges,-1,0
+66880,90,L. Waldschmidt,0,1
+66888,90,K. Schlotterbeck,-1,0
+66892,97,"Stanisic, J.",1,0
+66898,89,R. Hack,1,0
+66898,91,A. Stach,0,1
+66904,96,Andrich,-1,0
+66905,95,F. Kainz,1,0
+66909,91,N. Dovedan,0,-1
+66915,90,A. Kramaric,-1,0
+66916,90,F. Neuhaus,1,0
+66924,90,Downs,0,1
+66929,90,J. Haberer,0,1
+66937,90,R. Glatzel,0,1
+66944,87,Burnic,0,-1
+66950,90,B. Zivzivadze,-1,0
+66953,90,C. Uzun,-1,0
+66954,90,J. Perea,1,0
+66954,90,J. Perea,0,-1
+66960,87,C. Teuchert,0,-1
+66981,90,M. Reinthaler,-1,0
+66993,90,F. Reese,0,-1
+67005,87,J. van der Werff,0,1
+67008,98,B. Tomiak,1,0
+67010,90,E. Engelhardt,1,0
+67017,89,M. Muheim,1,0
+67029,90,Treu,0,1
+67035,89,I. Prtajin,0,1
+67042,89,D. Latza,0,-1
+67044,90,B. Pichler,1,0
+67050,86,Krempicki,0,-1
+67052,87,E. Engelhardt,1,0
+67052,90,E. Bicakcic,0,1
+67066,90,F. Musiala,0,1
+67075,90,S. Muroya,-1,0
+67076,90,M. El Hankouri,1,0
+67104,90,K. Pröger,0,1
+67114,90,Kuhinja,-1,0
+67132,86,R. Glatzel,1,0
+67145,90,T. Becker,1,0
+67182,87,B. Hussein,1,0
+67182,90,H. Tabakovic,0,-1
+67195,95,Wagner,0,1
+67208,90,E. Leopold,1,0
+67239,87,A. Grimaldi,0,-1
+72134,86,J. Kenny,1,0
+72161,86,L. Szabó,1,0
+72167,90,T. Duman,0,-1
+72168,90,J. Mees,-1,0
+72171,87,Isaac Lidberg,0,-1
+72182,91,I. Johannesson,0,-1
+72214,90,F. Wirtz,0,-1
+72224,88,Florian Rieder,0,1
+72224,94,Leitsch,1,0
+72241,90,V. Boniface,0,1
+72248,89,S. Machino,1,0
+72255,97,D. Undav,1,0
+72257,96,T. Cvancara,0,1
+72260,99,E. Demirovic,-1,0
+72261,94,O. Marmoush,-1,0
+72280,90,R. Schmid,-1,0
+72298,90,O. Burke,0,1
+72302,89,K. Miyoshi,-1,0
+72309,87,J. Bruun Larsen,0,1
+72327,94,J. Wind,0,1
+72332,91,J. Bruun Larsen,1,0
+72362,95,L. Scienza,1,0
+72378,95,A. Hložek,-1,0
+72380,93,Keven Schlotterbeck,0,1
+72404,87,M. Amoura,0,-1
+72411,89,Philipp Treu,0,-1
+72439,88,A. Stiller,1,0
+72439,94,P. Schick,0,-1
+72458,91,Emiliano Buendia,0,-1
+72467,90,Oliver Burke,0,-1
+72472,90,J. Manzambi,0,-1
+72473,90,Mert Kömür,0,-1
+72474,90,M. Geschwill,0,-1
+72481,89,D. Vavro,1,0
+72485,89,M. Honsak,0,-1
+72488,91,Pavel Kaderábek,-1,0
+72488,95,W. Anton,0,-1
+72492,86,F. Honorat,1,0
+72492,92,S. Machino,0,1
+72493,95," Poulsen, Yussuf",-1,0
+72496,93,J. Tah,1,0
+72499,91,T. Kleindienst,-1,0
+72501,88,N. Woltemade,0,-1
+72516,94,A. Ilic,0,-1
+72529,94,,0,1
+72594,93,D. Kownacki,0,-1
+72607,92,Luca Sirch,0,1
+72616,94,J. Justvan,0,-1
+72618,94,D. Selke,0,-1
+72628,90,I. Johannesson,1,0
+72632,90,A. Grimaldi,1,0
+72640,86,P. Ba,0,1
+72648,93,Knight,-1,0
+72652,86,L. Waldschmidt,0,-1
+72659,87,Jannik Rochelt,1,0
+72659,88,Havard Nielsen,0,-1
+72720,87,P. Neumann,-1,0
+72723,90,F. Kainz,0,-1
+77260,90,M. Bülter,0,-1
+77263,89,E. Smith,-1,0
+77267,94,Karim Coulibaly,-1,0
+77269,89,Nadiem Amiri,1,0
+77276,86,D. Scherhant,0,1
+77279,90,I. Johannesson,1,0
+77279,90,M. Arnold,0,1
+77279,90,J. Kaminski,1,0
+77283,92,J. Scally,1,0
+77311,87,V. Grifo,-1,0
+77321,96,M. Beier,0,1
+77329,86,J. Stage,1,0
+77340,90,S. Mbangula,0,1
+77343,90,H. Kane,1,0
+77345,90,R. Königsdörffer,-1,0
+77347,89,K. Adeyemi,0,1
+77347,91,D. Undav,1,0
+77355,93,Luis Díaz,0,1
+77357,96,M. Batshuayi,-1,0
+77359,91,S. El Mala,1,0
+77361,90,S. Schimmer,1,0
+77361,95,J. Schöppner,0,-1
+77363,94,Fábio Vieira,0,1
+77370,90,S. Schimmer,0,1
+77371,90,R.-J. Jones,1,0
+77373,87,H. Kane,-1,0
+77389,90,A. Schäfer,0,-1
+77393,92,M. Dahoud,0,1
+77393,96,Carney Chukwuemeka,1,0
+77398,86,D. Doekhi,-1,0
+77399,93,M. Kaars,-1,0
+77404,87,Nikolas Nartey,0,1
+77405,88,D. Pejcinovic,0,1
+77406,92,Marin Ljubicic,1,0
+77410,95,E. Can,0,1
+77412,95,A. Knauff,1,0
+77417,86,R. Ache,0,1
+77431,94,K. Topp,-1,0
+77432,90,E. Demirovic,0,1
+77441,87,S. Guirassy,0,-1
+77442,87,Leopold Querfeld,-1,0
+77449,89,B. Gruda,-1,0
+77458,95,Fabio Silva,1,0
+77459,87,M. Gregoritsch,1,0
+77459,90,E. Rexhbiecaj,0,-1
+77462,88,D. Undav,1,0
+77464,88,J. Quansah,-1,0
+77466,87,J. Kimmich,0,-1
+77469,94,K. Diks,0,1
+77474,86,M. Ginter,-1,0
+77475,90,da Costa,-1,0
+77476,90,A. Chaves,0,1
+77485,92,W. Jeong,0,-1
+77493,89,P. Nebel,0,1
+77502,92,T. Bischof,1,0
+77502,99,Lennart Karl,0,-1
+77504,94,K. Adeyemi,0,-1
+77519,97,F. Rieder,0,-1
+77523,90,Nadiem Amiri,1,0
+77525,86,L. Waldschmidt,1,0
+77526,87,S. Guirassy,1,0
+77526,98,A. Kramaric,0,1
+77536,90,Ramaj,-1,0
+77541,88,H. Tabakovic,0,1
+77542,89,Livan Burcu,-1,0
+77544,90,T. Tomas,1,0
+77546,88,O. Burke,0,-1
+77556,90,J. Burkardt,-1,0
+77577,90,Maximilian Rohr,0,1
+77578,99,F. Bilbija,0,1
+77580,88,Lilian Egloff,0,1
+77589,94,Killian Corredor,0,-1
+77592,88,Felix Higl,1,0
+77592,96,Sebastian Polter,0,1
+77594,92,Frederik Schmahl,0,1
+77602,100,Luca Herrmann,0,-1
+77605,93,Noah Pesch,-1,0
+77605,98,M. John,0,-1
+77607,91,F. Alidou,0,1
+77610,89,Isaiah Young,1,0
+77612,90,Younes Ebnoutalib,-1,0
+77625,86,I. Sissoko,1,0
+77625,92,Adriano Grimaldi,0,1
+77631,90,O. Stange,0,1
+77645,86,L. Szabó,-1,0
+77645,88,S. Machino,0,-1
+77647,90,J. Lemmer,-1,0
+77652,90,M. Ritter,0,-1
+77654,86,Carl Johansson,1,0
+77657,86,Louis Köster,-1,0
+77659,93,Dion Knoche,1,0
+77660,90,M. Krattenmacher,0,1
+77670,90,F. Schleusener,0,1
+77678,90,Hiroki Akiyama,0,-1
+77679,90,J. Dehm,0,1
+78053,88,C. Lenz,1,0
+78053,95,Cedric Itten,0,1
+78055,90,F. Keidel,0,-1
+78065,86,B. Lasme,0,1
+78067,89,L. Schneider,0,-1
+78076,96,Zidan Sertdemir,-1,0
+78079,92,Steven Skrzybski,1,0
+78088,86,Shio Fukuda,1,0
+78093,95,Russo,1,0
+78094,94,E. Amenyido,-1,0
+78166,94,M. Wanitzek,-1,0
+78171,90,M. Winkler,0,-1
+78185,93,Shio Fukuda,0,1

@@ -1,0 +1,15 @@
+
+PostgreSQL stand-alone backend 16.2
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "WindowAgg  (cost=0.29..1849.73 rows=19584 width=24) (actual time=0.054..15.430 rows=19584 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Index Only Scan using form_idx on mart_form  (cost=0.29..1458.05 rows=19584 width=20) (actual time=0.044..8.613 rows=19584 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Heap Fetches: 19584"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Planning Time: 0.730 ms"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Execution Time: 16.070 ms"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 

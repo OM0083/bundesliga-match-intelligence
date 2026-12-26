@@ -1,0 +1,55 @@
+check_id,run_id,rule_name,table_name,severity,passed,failed_rows,checked_at
+1,10,All seasons loaded,coverage,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+2,10,306 finished,coverage,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+3,10,34 games,standings,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+4,10,18 teams,standings,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+5,10,Distinct clubs,fact_match,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+6,10,Scores present,fact_match,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+7,10,Nonnegative,fact_match,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+8,10,Season dates,fact_match,WARN,t,0,2026-12-26 12:49:09.616295+05:30
+9,10,Goal parents,fact_goal,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+10,10,Reference coverage,official,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+11,10,Elo range,elo_rating,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+12,10,Two ratings,elo_rating,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+13,10,Probability mass,prediction,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+14,10,Simulation totals,sim_results,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+15,10,All snapshots,sim_results,ERROR,t,0,2026-12-26 12:49:09.616295+05:30
+16,10,Points variance,table_validation,WARN,f,18,2026-12-26 12:49:09.616295+05:30
+17,10,Goal gaps,goal_audit,WARN,f,367,2026-12-26 12:49:09.616295+05:30
+18,10,Missing attendance,fact_match,WARN,f,7220,2026-12-26 12:49:09.616295+05:30
+19,18,All seasons loaded,coverage,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+20,18,306 finished,coverage,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+21,18,34 games,standings,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+22,18,18 teams,standings,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+23,18,Distinct clubs,fact_match,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+24,18,Scores present,fact_match,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+25,18,Nonnegative,fact_match,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+26,18,Season dates,fact_match,WARN,t,0,2026-12-26 12:49:20.757645+05:30
+27,18,Goal parents,fact_goal,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+28,18,Reference coverage,official,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+29,18,Elo range,elo_rating,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+30,18,Two ratings,elo_rating,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+31,18,Probability mass,prediction,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+32,18,Simulation totals,sim_results,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+33,18,All snapshots,sim_results,ERROR,t,0,2026-12-26 12:49:20.757645+05:30
+34,18,Points variance,table_validation,WARN,f,18,2026-12-26 12:49:20.757645+05:30
+35,18,Goal gaps,goal_audit,WARN,f,367,2026-12-26 12:49:20.757645+05:30
+36,18,Missing attendance,fact_match,WARN,f,7220,2026-12-26 12:49:20.757645+05:30
+37,26,All seasons loaded,coverage,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+38,26,306 finished,coverage,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+39,26,34 games,standings,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+40,26,18 teams,standings,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+41,26,Distinct clubs,fact_match,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+42,26,Scores present,fact_match,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+43,26,Nonnegative,fact_match,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+44,26,Season dates,fact_match,WARN,t,0,2026-12-26 12:50:17.768691+05:30
+45,26,Goal parents,fact_goal,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+46,26,Reference coverage,official,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+47,26,Elo range,elo_rating,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+48,26,Two ratings,elo_rating,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+49,26,Probability mass,prediction,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+50,26,Simulation totals,sim_results,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+51,26,All snapshots,sim_results,ERROR,t,0,2026-12-26 12:50:17.768691+05:30
+52,26,Points variance,table_validation,WARN,f,18,2026-12-26 12:50:17.768691+05:30
+53,26,Goal gaps,goal_audit,WARN,f,367,2026-12-26 12:50:17.768691+05:30
+54,26,Missing attendance,fact_match,WARN,f,7220,2026-12-26 12:50:17.768691+05:30
